@@ -1,0 +1,30 @@
+providers:
+
+  openai:
+    enabled: true
+    type: openai_compatible
+
+    service: hormouz
+    base_url_env: OPENAI_BASE_URL
+    api_key_env: OPENAI_API_KEY
+    api_mode: chat_completions
+
+    profiles:
+
+      economical:
+        model: deepseek/deepseek-v4.1-flash
+
+      balanced:
+        model: deepseek/deepseek-v4.1-flash
+
+      advanced:
+        model: deepseek/deepseek-v4-pro
+        enabled: false
+
+  anthropic:
+    enabled: false
+    profiles: {}
+
+  google:
+    enabled: false
+    profiles: {}

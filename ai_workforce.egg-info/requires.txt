@@ -1,0 +1,6 @@
+openai-agents
+pydantic-settings
+python-dotenv
+PyYAML
+typer
+rich

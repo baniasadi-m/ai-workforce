@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: ai-workforce
+Version: 0.1.0
+Summary: Personal AI DevOps Workforce
+Requires-Python: >=3.10
+Requires-Dist: openai-agents
+Requires-Dist: pydantic-settings
+Requires-Dist: python-dotenv
+Requires-Dist: PyYAML
+Requires-Dist: typer
+Requires-Dist: rich

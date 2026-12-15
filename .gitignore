@@ -1,16 +1,12 @@
-.venv/
-__pycache__/
-*.py[cod]
-
 .env
 .env.*
 !.env.example
 
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+data/
 .pytest_cache/
 .ruff_cache/
-.mypy_cache/
-
-*.log
-
-data/*.db
-data/*.sqlite3

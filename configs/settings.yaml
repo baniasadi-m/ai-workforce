@@ -1,0 +1,17 @@
+application:
+  name: ai-workforce
+  version: 0.1.0
+  environment: development
+
+logging:
+  level: INFO
+  format: json
+
+execution:
+  max_agent_turns: 8
+  max_concurrent_runs: 1
+
+security:
+  human_approval_required: true
+  allow_production_access: false
+  allow_unrestricted_shell: false
